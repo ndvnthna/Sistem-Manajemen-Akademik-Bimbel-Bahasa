@@ -1,0 +1,9 @@
+{
+    "intelephense.files.associations": {
+        "*.php": "php"
+    },
+    "intelephense.environment.includePaths": [
+        "E:/laragon/www/SISWA/assets/vendor/dompdf/vendor",
+        "E:/laragon/www/SISWA/assets/vendor/dompdf/vendor/dompdf/dompdf/src"
+    ]
+}

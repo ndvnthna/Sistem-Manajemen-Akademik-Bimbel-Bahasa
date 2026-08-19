@@ -1,0 +1,344 @@
+body {
+  font-family: poppins, sans-serif;
+  background: #F5E9D8; /* Diubah ke Krem Lembut */
+  color: #406093;     /* Diubah ke Biru Utama */
+}
+
+.sidebar-menu {
+  margin-top: 30px;
+  margin-left: 30px;
+  padding: 30px;
+  border-radius: 26px;
+  background: #fff;  /* Tetap Putih */
+  width: 290px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9;
+  overflow-y: auto;
+  border: 1px solid #e0e0e0;
+}
+
+.sidebar-menu .brand img {
+  width: 70px;
+  height: 70px;
+}
+
+.sidebar-menu .brand h3 {
+  color: #406093; /* Diubah ke Biru Utama */
+  font-weight: 600;
+  font-size: 21px;
+  margin-bottom: 0;
+}
+
+.sidebar-menu .menus .item {
+  margin-bottom: 36px;
+  padding-top: 3px;
+}
+
+.sidebar-menu .menus .item i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #406093; /* Diubah ke Biru Utama */
+  border: 2px solid #406093; /* Diubah ke Biru Utama */
+  width: 16px;
+  height: 16px;
+  padding: 12px;
+  border-radius: 41%;
+  margin-right: 12px;
+}
+
+.sidebar-menu .menus .item a {
+  font-size: 16px;
+  text-decoration: none;
+  font-weight: 500;
+  color: #999aa4;
+}
+
+.sidebar-menu .menus .item a:hover {
+  color: #406093; /* Diubah ke Biru Utama */
+}
+
+.sidebar-menu .menus .item.active i {
+  color: #406093; /* Diubah ke Biru Utama */
+  border: 2px solid #406093; /* Diubah ke Biru Utama */
+}
+
+.sidebar-menu .menus .item.active a {
+  color: #406093; /* Diubah ke Biru Utama */
+  font-weight: 700;
+}
+
+.mobile-menu {
+  padding: 30px;
+}
+
+.mobile-menu .bottom-navigation {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  z-index: 1200;
+}
+
+.mobile-menu .card-menu {
+  background: #fff; /* Tetap Putih */
+  padding: 20px;
+}
+
+.item-menu a {
+  color: #999aa4;
+  text-decoration: none;
+}
+
+.item-menu a:hover {
+  color: #406093; /* Diubah ke Biru Utama */
+  text-decoration: none;
+}
+
+.item-menu a i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #999aa4;
+  text-decoration: none;
+  border: 2px solid #999aa4;
+  width: 16px;
+  height: 16px;
+  padding: 12px;
+  border-radius: 41%;
+  margin-right: 12px;
+}
+
+.item-menu.active a i {
+  color: #406093; /* Diubah ke Biru Utama */
+  text-decoration: none;
+  border: 2px solid #406093; /* Diubah ke Biru Utama */
+}
+
+.content-wrapper {
+  margin-left: 330px;
+  margin-right: auto;
+  position: relative;
+  padding: 50px 20px;
+}
+
+.table {
+  --bs-table-striped-bg: #fff; /* Diubah ke Putih */
+}
+
+tbody, td, tfoot, th, thead, tr {
+  border-color: #fff; /* Diubah ke Putih */
+  border-style: solid;
+  border-width: 0;
+}
+
+.btn-brand {
+  color: #fff;
+  background-color: #406093; /* Diubah ke Biru Utama */
+  padding: 11px 42px;
+  font-weight: 500;
+  border-color: #406093;     /* Diubah ke Biru Utama */
+  border-radius: 100rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(13, 20, 49, 0.07);
+}
+
+.btn-brand:hover {
+  color: #fff;
+  background-color: #2f4973; /* Warna Biru yang sedikit lebih gelap untuk hover */
+  border-color: #2f4973;
+}
+
+.btn-brand.focus, .btn-brand:focus {
+  box-shadow: 0 0.125rem 0.25rem rgba(13, 20, 49, 0.07),
+              0 0 0 0.0625rem rgba(64, 96, 147, 0.5);
+}
+
+.btn-brand.disabled, .btn-brand:disabled {
+  color: #fff;
+  background-color: #999aa4;
+  border-color: #999aa4;
+}
+
+.btn-brand:not(:disabled):not(.disabled).active,
+.btn-brand:not(:disabled):not(.disabled):active,
+.show > .btn-brand.dropdown-toggle {
+  color: #fff;
+  background-color: #2f4973;
+  border-color: #2f4973;
+}
+
+.btn-outline-brand {
+  color: #406093; /* Diubah ke Biru Utama */
+  padding: 10px 40px;
+  font-weight: 500;
+  border: 2px solid #406093; /* Diubah ke Biru Utama */
+  border-radius: 100rem;
+}
+
+.btn-outline-brand:hover {
+  color: #fff;
+  background-color: #406093; /* Diubah ke Biru Utama */
+  border-color: #406093;
+}
+
+.btn-check:focus + .btn-outline-brand,
+.btn-outline-brand:focus {
+  box-shadow: 0 0 0 0.25rem rgba(64, 96, 147, 0.5);
+}
+
+.btn-check:checked + .btn-outline-brand,
+.btn-check:active + .btn-outline-brand,
+.btn-outline-brand:active,
+.btn-outline-brand.active,
+.btn-outline-brand.dropdown-toggle.show {
+  color: #fff;
+  background-color: #406093;
+  border-color: #406093;
+}
+
+.btn-outline-secondary {
+  color: #999aa4;
+  padding: 10px 40px;
+  font-weight: 500;
+  border: 2px solid #999aa4;
+  border-radius: 100rem;
+}
+
+.btn-outline-secondary:hover {
+  color: #fff;
+  background-color: #999aa4;
+  border-color: #999aa4;
+}
+
+.form-control {
+  color: #406093 !important; /* Diubah ke Biru Utama */
+}
+
+.form-control:focus {
+  border-color: #406093;
+  box-shadow: 0 0 0 0.2rem rgba(64, 96, 147, 0.2);
+}
+
+.form-select {
+  color: #406093 !important; /* Diubah ke Biru Utama */
+}
+
+.form-select:focus {
+  border-color: #406093;
+  box-shadow: 0 0 0 0.2rem rgba(64, 96, 147, 0.2);
+}
+
+.flatpickr-day.selected,
+.flatpickr-day.startRange,
+.flatpickr-day.endRange,
+.flatpickr-day.selected:hover {
+  background: #fff;
+  color: #406093; /* Diubah ke Biru Utama */
+  font-weight: 500;
+  border: 2px solid #406093; /* Diubah ke Biru Utama */
+  line-height: 37px;
+}
+
+.foto-profil {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+}
+
+.icon-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #406093; /* Diubah ke Biru Utama */
+  border: 2px solid #406093; /* Diubah ke Biru Utama */
+  width: 18px;
+  height: 18px;
+  padding: 14px;
+  font-size: 18px;
+  border-radius: 41%;
+  margin-right: 12px;
+  margin-bottom: 8px;
+}
+
+.icon-title-content {
+  color: #406093; /* Diubah ke Biru Utama */
+  font-size: 19px;
+  margin-right: 12px;
+  padding-top: 4px;
+}
+
+.icon-widget {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #406093; /* Diubah ke Biru Utama */
+  border: 2px solid #406093; /* Diubah ke Biru Utama */
+  width: 25px;
+  height: 25px;
+  padding: 23px;
+  font-size: 27px;
+  border-radius: 41%;
+}
+
+.icon-widget-kelas {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #999aa4;
+  border: 2px solid #999aa4;
+  width: 35px;
+  height: 35px;
+  padding: 33px;
+  font-size: 37px;
+  border-radius: 41%;
+}
+
+.breadcrumb .breadcrumb-item a:hover {
+  color: #406093 !important; /* Diubah ke Biru Utama */
+  text-decoration: none;
+}
+
+.page-item.active .page-link {
+  z-index: 3;
+  color: #406093; /* Diubah ke Biru Utama */
+  font-weight: 500;
+  background-color: #fff;
+  border: 2px solid #406093; /* Diubah ke Biru Utama */
+}
+
+.text-brand {
+  color: #406093 !important; /* Diubah ke Biru Utama */
+}
+
+.text-dark {
+  color: #406093 !important; /* Diubah ke Biru Utama agar selaras */
+}
+
+.alert-secondary {
+  color: #406093; /* Diubah ke Biru Utama */
+  background-color: #F5E9D8; /* Diubah ke Krem Lembut */
+  border-color: #e5e9f2;
+}
+
+/* --- Media Queries Tetap --- */
+@media (max-width: 575px) {
+  .content-wrapper {
+    margin-left: 0;
+    margin-right: auto;
+    position: relative;
+    padding: 30px 18px 50px;
+  }
+}
+@media (min-width: 576px) and (max-width: 767px) {
+  .content-wrapper {
+    margin-left: 0;
+    margin-right: auto;
+    position: relative;
+    padding: 30px 30px 50px;
+  }
+}
