@@ -10,7 +10,6 @@ Aplikasi ini dibangun menggunakan stack teknologi berikut:
 - Database Management System: MySQL versi 8.x
 - Database Driver: MySQLi Extension
 - CSS Framework: Bootstrap 5
-- Datetime Picker: Library Flatpickr
 
 
 Fitur Utama
@@ -43,7 +42,7 @@ Aplikasi ini menerapkan konsep standar pengembangan web:
     - Filter & Search: Pencarian data interaktif dan penyaringan laporan berdasarkan periode.
 
 
-Struktur Database (Gambaran Umum)
+Struktur Database
 Entitas utama yang saling terhubung dalam sistem ini meliputi:
     - `mentor` – Menyimpan data pengajar/instruktur.
     - `kelas` – Menyimpan informasi program kelas bahasa.
