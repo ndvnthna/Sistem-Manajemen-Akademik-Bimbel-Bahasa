@@ -6,9 +6,9 @@ Proyek ini dikembangkan bersama sebagai bentuk tugas/pengembangan dari studi kas
 
 Teknologi & Library
 Aplikasi ini dibangun menggunakan stack teknologi berikut:
-- Bahasa Pemrograman: PHP versi 8.x
-- Database Management System: MySQL versi 8.x
-- Database Driver: MySQLi Extension
+- Bahasa Pemrograman: PHP
+- Database Management System: MySQL
+- Database: MySQL/HeidiSQL
 - CSS Framework: Bootstrap 5
 
 
